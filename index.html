@@ -1,47 +1,20 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f9">
-  <title>Markdown Studio</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Markdown Studio home">
-      <span class="brand-mark">M<span>D</span></span>
-      <span class="brand-name">Markdown<span>Studio</span></span>
-    </a>
-    <div class="file-label"><span class="status-dot"></span><span id="filename">Untitled.md</span><span id="save-status">Saved</span></div>
-    <div class="view-switch" role="group" aria-label="Choose screen view">
-      <button class="view-option active" id="viewer-mode" aria-pressed="true">Viewer</button>
-      <button class="view-option" id="editor-mode" aria-pressed="false">Editor</button>
-    </div>
-    <div class="toolbar">
-      <button class="button theme-button" id="theme-button" aria-label="Switch to dark mode" title="Switch color theme"><span aria-hidden="true">☾</span><span class="theme-label">Dark</span></button>
-      <button class="button button-quiet" id="open-button" title="Open a Markdown file">Open file</button>
-      <input id="file-input" type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden>
-      <button class="button button-primary" id="save-button" title="Download as Markdown">Download <span aria-hidden="true">↓</span></button>
-    </div>
-  </header>
-
-  <main class="workspace" data-mode="viewer">
-    <section class="pane editor-pane" aria-label="Markdown editor">
-      <div class="pane-heading"><div><span class="eyebrow">WRITE</span><h1>Editor</h1></div><span class="pane-hint">Markdown</span></div>
-      <div class="editor-wrap">
-        <div class="line-numbers" id="line-numbers" aria-hidden="true">1</div>
-        <textarea id="editor" spellcheck="false" aria-label="Markdown source" autocapitalize="off" autocomplete="off"></textarea>
-      </div>
-      <footer class="pane-footer"><span id="word-count">0 words</span><span>Markdown supported</span></footer>
-    </section>
-    <section class="pane preview-pane" aria-label="Rendered preview">
-      <div class="pane-heading"><div><span class="eyebrow">PREVIEW</span><h2>Reading view</h2></div><button class="icon-button" id="copy-button" title="Copy rendered text" aria-label="Copy rendered text"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div>
-      <article class="markdown-body" id="preview"></article>
-      <footer class="pane-footer"><span>Live preview</span><span id="reading-time">1 min read</span></footer>
-    </section>
-  </main>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eef0f4" />
+    <meta name="description" content="Markdown Studio is a focused Markdown editor and reading view. Write, preview, and export without leaving your browser." />
+    <meta property="og:title" content="Markdown Studio" />
+    <meta property="og:description" content="Write Markdown, read it beautifully, export anywhere. Everything stays in your browser." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Markdown Studio</title>
+    <script src="/theme-init.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Markdown Studio needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
